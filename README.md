@@ -48,8 +48,8 @@ I am a self-taught **IT Specialist and Systems Engineer** with over 5 years of h
 ### 🛍️ [Unlock Digital (`unlockdigital.online`)](https://unlockdigital.online)
 > Automated digital software licensing platform engineered for high availability, bilingual EN/AR SEO, verified license provisioning, and Cloudflare Edge protection.
 
-### 🩺 [Autodesk Licensing Doctor (`v1.5.5+`)](https://github.com/Es1amAshraf/autodesk-licensing-doctor) · [adskdoctor.unlockdigital.online](https://adskdoctor.unlockdigital.online)
-> Portable diagnostic, cleanup, and recovery toolkit for Autodesk 2020+ licensing (`ADLS`, `AdSSO`, Identity Manager, WebView2), featuring a bilingual WPF GUI, rollback scripts, Pester CI, and Cloudflare Pages OTA deployment.
+### 🩺 [Autodesk Licensing Doctor (`v1.5.9+`)](https://github.com/Es1amAshraf/autodesk-licensing-doctor) · [adskdoctor.unlockdigital.online](https://adskdoctor.unlockdigital.online)
+> Portable diagnostic, cleanup, and recovery toolkit for Autodesk 2020+ licensing (`ADLS`, `AdSSO`, Identity Manager, WebView2, AdODIS), featuring a bilingual PowerShell + .NET 8 WPF GUI, rollback scripts, Pester CI, and Cloudflare Pages OTA deployment.
 
 ---
 
