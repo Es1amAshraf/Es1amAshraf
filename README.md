@@ -75,7 +75,7 @@ I am a self-taught **IT Specialist and Systems Engineer** with over 5 years of h
 - 📧 **Email**: [eslamashraf.it@gmail.com](mailto:eslamashraf.it@gmail.com)
 - 🐦 **X / Twitter**: [@Es1amAshraf](https://twitter.com/Es1amAshraf)
 - 📘 **Facebook**: [fb.me/EslamAshrafAbbas](https://fb.me/EslamAshrafAbbas)
-- 📸 **Instagram**: [instagr.am/asapeskam](https://instagr.am/asapeskam)
+- 📸 **Instagram**: [instagr.am/asapeslam](https://instagr.am/asapeslam)
 
 <div align="center">
 <sub>Engineered by Eslam Ashraf © 2026</sub>
