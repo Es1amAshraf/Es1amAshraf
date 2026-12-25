@@ -51,7 +51,7 @@ I am a self-taught **IT Specialist and Systems Engineer** with over 5 years of h
 ### 🩺 [AdskDoctor — Licensing Doctor for Autodesk® (`v1.5.11`)](https://github.com/Es1amAshraf/autodesk-licensing-doctor) · [adskdoctor.unlockdigital.online](https://adskdoctor.unlockdigital.online)
 > Portable diagnostic, cleanup, and recovery toolkit for Autodesk 2020+ licensing (`ADLS`, `AdSSO`, Identity Manager, WebView2, AdODIS), featuring a bilingual PowerShell + .NET 8 WPF GUI, rollback scripts, Pester CI, and Cloudflare Pages OTA deployment.
 
-### 📡 [NetOps H188A — ZTE Router Manager & VDSL2 Diagnostics (`v1.4.2`)](https://github.com/Es1amAshraf/zte-router-manager)
+### 📡 [NetOps H188A — ZTE Router Manager & VDSL2 Diagnostics (`v1.4.3`)](https://github.com/Es1amAshraf/zte-router-manager)
 > Cyber-grade Flutter Android client built for **ZTE ZXHN H188A** routers in Egypt (**WE, Orange, Vodafone, Etisalat**) — featuring 1-tap Public IP renewal (`PPPALWAYSONDISCONNECT` / `PPPALWAYSONCONNECT`), interactive 4x-zoomable 360° Wi-Fi radar (Online/Offline states, tap device cards, background stranger alerts), VDSL2 SNR/attenuation fault diagnosis, Ping & Traceroute tools, cumulative monthly data usage tracker, Android Keystore biometric login, and bilingual EN/AR cyber UI.
 
 ---
